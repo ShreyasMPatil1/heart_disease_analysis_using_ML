@@ -1,0 +1,72 @@
+2025-07-22 10:59:58,090 ERROR: Error during cleanup: can't invoke "winfo" command: application has been destroyed
+Traceback (most recent call last):
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 165, in run
+    self.cleanup()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 179, in cleanup
+    if window and hasattr(window, 'window') and window.window.winfo_exists():
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\shrey\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1234, in winfo_exists
+    self.tk.call('winfo', 'exists', self._w))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: can't invoke "winfo" command: application has been destroyed
+2025-07-22 11:02:03,603 ERROR: Error during cleanup: can't invoke "winfo" command: application has been destroyed
+Traceback (most recent call last):
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 165, in run
+    self.cleanup()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 179, in cleanup
+    if window and hasattr(window, 'window') and window.window.winfo_exists():
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\shrey\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1234, in winfo_exists
+    self.tk.call('winfo', 'exists', self._w))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: can't invoke "winfo" command: application has been destroyed
+2025-07-22 11:03:18,606 ERROR: Error during cleanup: can't invoke "winfo" command: application has been destroyed
+Traceback (most recent call last):
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 165, in run
+    self.cleanup()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 179, in cleanup
+    if window and hasattr(window, 'window') and window.window.winfo_exists():
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\shrey\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1234, in winfo_exists
+    self.tk.call('winfo', 'exists', self._w))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: can't invoke "winfo" command: application has been destroyed
+2025-07-22 11:08:54,844 ERROR: Error during cleanup: can't invoke "winfo" command: application has been destroyed
+Traceback (most recent call last):
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 163, in run
+    self.cleanup()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 177, in cleanup
+    if window and hasattr(window, 'window') and window.window.winfo_exists():
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\shrey\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1234, in winfo_exists
+    self.tk.call('winfo', 'exists', self._w))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: can't invoke "winfo" command: application has been destroyed
+2025-07-22 11:11:08,983 ERROR: Error during cleanup: can't invoke "winfo" command: application has been destroyed
+Traceback (most recent call last):
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 163, in run
+    self.cleanup()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 177, in cleanup
+    if window and hasattr(window, 'window') and window.window.winfo_exists():
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\shrey\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1234, in winfo_exists
+    self.tk.call('winfo', 'exists', self._w))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: can't invoke "winfo" command: application has been destroyed
+2025-07-22 11:16:58,061 ERROR: Error during cleanup: can't invoke "winfo" command: application has been destroyed
+Traceback (most recent call last):
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 163, in run
+    self.cleanup()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\shrey\OneDrive\Documents\Heart\HeartDiseaseApp\main.py", line 177, in cleanup
+    if window and hasattr(window, 'window') and window.window.winfo_exists():
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\shrey\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1234, in winfo_exists
+    self.tk.call('winfo', 'exists', self._w))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: can't invoke "winfo" command: application has been destroyed

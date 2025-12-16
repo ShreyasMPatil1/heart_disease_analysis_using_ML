@@ -1,0 +1,16 @@
+[
+    {
+        "drug_name": "Ecosprin",
+        "dosage_(e.g.,_50mg)": "50mg",
+        "frequency_(e.g.,_twice_a_day)": "Twice",
+        "start_date_(yyyy-mm-dd)": "2025-08-07",
+        "end_date_(yyyy-mm-dd)": "2025-08-10"
+    },
+    {
+        "drug_name": "Oxidocin",
+        "dosage_(e.g.,_50mg)": "10mg",
+        "frequency_(e.g.,_twice_a_day)": "Three",
+        "start_date_(yyyy-mm-dd)": "2025-09-05",
+        "end_date_(yyyy-mm-dd)": "2025-09-10"
+    }
+]

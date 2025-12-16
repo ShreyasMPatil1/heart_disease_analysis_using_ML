@@ -1,0 +1,16 @@
+[
+    {
+        "date_": "2025-08-07",
+        "time_": "18:30",
+        "doctor_name": "Shnakar V",
+        "reason_for_visit": "General Checkup",
+        "status": "Booked"
+    },
+    {
+        "date_": "2025-09-05",
+        "time_": "12:00",
+        "doctor_name": "Shree",
+        "reason_for_visit": "Visit",
+        "status": "Booked"
+    }
+]

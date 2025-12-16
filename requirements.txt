@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+reportlab
+# Tkinter is included with standard Python installations
+ttkbootstrap
